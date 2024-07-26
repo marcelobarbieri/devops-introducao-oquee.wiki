@@ -34,4 +34,13 @@
 * Cultura de aprendizado
 
 # O framework CALMS para DevOps
+
+|Letra |Referência |Descrição                  |
+|:---  |:---       |:---                       |
+|C     |Culture    |Cultura Organizacional     |
+|A     |Automation |Automação                  |
+|L     |Lean       |Metodologia                |
+|M     |Measurement|Mensuração, Observabilidade|
+|S     |Sharing    |Compartilhamento           |  
+
 # Processos em DevOps e Ferramentas
