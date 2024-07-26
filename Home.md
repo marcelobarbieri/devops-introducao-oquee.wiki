@@ -13,7 +13,7 @@ Modelos:
   * Scrum
   * Kanban
 
-A divisão entre Dev e Ops não muda para os modelos acima.
+A divisão entre Dev e Ops não muda para os modelos acima:
 
 * Dev
   * Conhece profundamente programação
@@ -26,7 +26,8 @@ A divisão entre Dev e Ops não muda para os modelos acima.
   * Conhecimento mínimo ou nulo de programação
   * Não tem contato com o processo de desenvolvimento e compilação do software
 
-Cultura DevOps
+Cultura DevOps:
+
 * Equipe multidisciplinar com interesses em comum e foco no produto
 * Comunicação ágil e simplificada
 * Foco nas pessoas e nas equipes
