@@ -46,3 +46,6 @@
 # Processos em DevOps e Ferramentas
 
 ![](https://github.com/marcelobarbieri/devops-introducao-oquee/blob/main/Assets/Imagens/imagem002.png)
+
+> Movimento infinito
+
