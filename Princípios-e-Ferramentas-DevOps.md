@@ -1,6 +1,6 @@
 # Os 3 princípios do DevOps
 
-## Fluxo
+## Fluxo de Valor
 
 **Focado no fluxo de valor tecnológico onde o objetivo é a análise e otimização dos processos da esquerda para a direita.**
 
