@@ -23,5 +23,3 @@ DevOps, que combina "desenvolvimento" (Development) e "operações" (Operations)
 ## Futuro do DevOps
 
 O futuro do DevOps parece promissor, com tendências como DevSecOps (integrando segurança no ciclo DevOps), NoOps (minimizando a necessidade de operações manuais), e a crescente adoção de práticas de Inteligência Artificial e Machine Learning para otimizar e automatizar ainda mais os processos DevOps.
-
-Se você quiser explorar mais detalhes sobre como o DevOps está sendo implementado em diferentes indústrias ou quais são as últimas tendências e ferramentas, sinta-se à vontade para perguntar!
