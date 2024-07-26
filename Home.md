@@ -26,10 +26,10 @@ A divisão entre Dev e Ops não muda para os modelos acima.
   * Conhecimento mínimo ou nulo de programação
   * Não tem contato com o processo de desenvolvimento e compilação do software
 
-* Cultura DevOps
-  * Equipe multidisciplinar com interesses em comum e foco no produto
-  * Comunicação ágil e simplificada
-  * Foco nas pessoas e nas equipes
-  * Cultura colaborativa
-  * O objetivo é sempre resolver o problema e aprender com ele
-  * Entrega de software de forma ágil, segura e estável
+Cultura DevOps
+* Equipe multidisciplinar com interesses em comum e foco no produto
+* Comunicação ágil e simplificada
+* Foco nas pessoas e nas equipes
+* Cultura colaborativa
+* O objetivo é sempre resolver o problema e aprender com ele
+* Entrega de software de forma ágil, segura e estável
